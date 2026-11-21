@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
-- [fix(app): run git_info and git_root off the main thread](https://github.com/Frazzer951/ftm/pull/123) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [feat(app): check for updates hourly on every install and offer each install&#39;s update](https://github.com/Frazzer951/ftm/pull/122) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [feat(cli): move a workspace under another or to the top level with ftm move](https://github.com/Frazzer951/ftm/pull/118) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix(app): map the sound volume slider to gain on a cubic taper](https://github.com/Frazzer951/ftm/pull/114) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix(app): bump tao to 0.37.2 so AppKit exceptions in sendEvent: no longer abort](https://github.com/Frazzer951/ftm/pull/112) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [fix(ftmd): answer tasks for a hand-resumed Claude whose status is stale](https://github.com/Frazzer951/ftm/pull/134) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [feat(app): Check for updates button in Settings → Updates (#131)](https://github.com/Frazzer951/ftm/pull/132) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [feat: task inbox: agents ask and flag, the user answers from the viewer panel](https://github.com/Frazzer951/ftm/pull/130) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [feat: artifact viewer panel, ftm show, and inline terminal images](https://github.com/Frazzer951/ftm/pull/127) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [fix(app): batch ftmd events so output bursts don&#39;t stall the page](https://github.com/Frazzer951/ftm/pull/125) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
