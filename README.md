@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix(app): keep clicks from being lost to status rebuilds, and log perf numbers (#135)](https://github.com/Frazzer951/ftm/pull/136) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [fix(ftmd): answer tasks for a hand-resumed Claude whose status is stale](https://github.com/Frazzer951/ftm/pull/134) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat(app): Check for updates button in Settings → Updates (#131)](https://github.com/Frazzer951/ftm/pull/132) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: task inbox: agents ask and flag, the user answers from the viewer panel](https://github.com/Frazzer951/ftm/pull/130) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: artifact viewer panel, ftm show, and inline terminal images](https://github.com/Frazzer951/ftm/pull/127) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix(app): batch ftmd events so output bursts don&#39;t stall the page](https://github.com/Frazzer951/ftm/pull/125) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
