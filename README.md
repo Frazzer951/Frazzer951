@@ -11,8 +11,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
 - [Frazzer951/ftm](https://github.com/Frazzer951/ftm) - 
+- [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
 - [Frazzer951/qbit_controller](https://github.com/Frazzer951/qbit_controller) - A Utility Script to help manage qBittorrent
 - [Frazzer951/jellyfin-curator](https://github.com/Frazzer951/jellyfin-curator) - Config-driven playlist and collection automation for Jellyfin
 - [Frazzer951/plex_unmonitorr](https://github.com/Frazzer951/plex_unmonitorr) - 
@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [fix(deps): pin @tauri-apps/api and cli to 2.12 to match the tauri crate](https://github.com/Frazzer951/ftm/pull/147) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [fix: flaky tests (subscribe race, pty prompt race, artifacts scratch dir, fake claude on new macOS)](https://github.com/Frazzer951/ftm/pull/145) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
+- [feat: clear merged/closed PRs from the PR pane (ftm#142)](https://github.com/Frazzer951/ftm/pull/143) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: PR manager — track agent PRs with gh, notify the owner on merge](https://github.com/Frazzer951/ftm/pull/141) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [fix(app): keep clicks from being lost to status rebuilds, and log perf numbers (#135)](https://github.com/Frazzer951/ftm/pull/136) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix(ftmd): answer tasks for a hand-resumed Claude whose status is stale](https://github.com/Frazzer951/ftm/pull/134) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [feat(app): Check for updates button in Settings → Updates (#131)](https://github.com/Frazzer951/ftm/pull/132) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [feat: task inbox: agents ask and flag, the user answers from the viewer panel](https://github.com/Frazzer951/ftm/pull/130) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
