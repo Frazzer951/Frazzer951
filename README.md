@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat(tasks): keep an exited agent&#39;s tasks and add ftm task move](https://github.com/Frazzer951/ftm/pull/149) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [fix(deps): pin @tauri-apps/api and cli to 2.12 to match the tauri crate](https://github.com/Frazzer951/ftm/pull/147) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [fix: flaky tests (subscribe race, pty prompt race, artifacts scratch dir, fake claude on new macOS)](https://github.com/Frazzer951/ftm/pull/145) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: clear merged/closed PRs from the PR pane (ftm#142)](https://github.com/Frazzer951/ftm/pull/143) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: PR manager — track agent PRs with gh, notify the owner on merge](https://github.com/Frazzer951/ftm/pull/141) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix(app): keep clicks from being lost to status rebuilds, and log perf numbers (#135)](https://github.com/Frazzer951/ftm/pull/136) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
