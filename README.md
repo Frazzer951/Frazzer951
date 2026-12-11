@@ -11,8 +11,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
 - [Frazzer951/ftm](https://github.com/Frazzer951/ftm) - 
+- [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
 - [Frazzer951/qbit_controller](https://github.com/Frazzer951/qbit_controller) - A Utility Script to help manage qBittorrent
 - [Frazzer951/jellyfin-curator](https://github.com/Frazzer951/jellyfin-curator) - Config-driven playlist and collection automation for Jellyfin
 - [Frazzer951/plex_unmonitorr](https://github.com/Frazzer951/plex_unmonitorr) - 
@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [feat(app): show the task number on Tasks panel rows and notifications](https://github.com/Frazzer951/ftm/pull/155) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: mark README stars from part test results](https://github.com/Frazzer951/Advent-Of-Code/pull/46) on [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code)
 - [chore: bump python dep floors, switch dependabot to uv](https://github.com/Frazzer951/Advent-Of-Code/pull/44) on [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code)
 - [feat(tasks): keep an exited agent&#39;s tasks and add ftm task move](https://github.com/Frazzer951/ftm/pull/149) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [fix(deps): pin @tauri-apps/api and cli to 2.12 to match the tauri crate](https://github.com/Frazzer951/ftm/pull/147) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [fix: flaky tests (subscribe race, pty prompt race, artifacts scratch dir, fake claude on new macOS)](https://github.com/Frazzer951/ftm/pull/145) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
