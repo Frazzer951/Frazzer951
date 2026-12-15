@@ -11,8 +11,8 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Frazzer951/ftm](https://github.com/Frazzer951/ftm) - 
 - [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
+- [Frazzer951/ftm](https://github.com/Frazzer951/ftm) - 
 - [Frazzer951/qbit_controller](https://github.com/Frazzer951/qbit_controller) - A Utility Script to help manage qBittorrent
 - [Frazzer951/jellyfin-curator](https://github.com/Frazzer951/jellyfin-curator) - Config-driven playlist and collection automation for Jellyfin
 - [Frazzer951/plex_unmonitorr](https://github.com/Frazzer951/plex_unmonitorr) - 
