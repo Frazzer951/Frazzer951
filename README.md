@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Keep legacy Docker members in their folders after an image update](https://github.com/alexphillips-dev/FolderView-Plus/pull/149) on [alexphillips-dev/FolderView-Plus](https://github.com/alexphillips-dev/FolderView-Plus)
 - [feat: status_since/open_tasks in ftm ls and ftm watch event stream](https://github.com/Frazzer951/ftm/pull/160) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat(ftmd): hold PR notifications and task answers while the user has a draft](https://github.com/Frazzer951/ftm/pull/157) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat(app): show the task number on Tasks panel rows and notifications](https://github.com/Frazzer951/ftm/pull/155) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat: mark README stars from part test results](https://github.com/Frazzer951/Advent-Of-Code/pull/46) on [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code)
-- [chore: bump python dep floors, switch dependabot to uv](https://github.com/Frazzer951/Advent-Of-Code/pull/44) on [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code)
