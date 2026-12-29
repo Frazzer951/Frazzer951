@@ -11,11 +11,11 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [Frazzer951/docker-github-backup](https://github.com/Frazzer951/docker-github-backup) - 
 - [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code) - 
 - [Frazzer951/ftm](https://github.com/Frazzer951/ftm) - 
 - [Frazzer951/pkgbuilds](https://github.com/Frazzer951/pkgbuilds) - 
 - [Frazzer951/qbit_controller](https://github.com/Frazzer951/qbit_controller) - A Utility Script to help manage qBittorrent
-- [Frazzer951/jellyfin-curator](https://github.com/Frazzer951/jellyfin-curator) - Config-driven playlist and collection automation for Jellyfin
 
 #### 🌱 My latest projects
 
@@ -27,8 +27,8 @@
 
 #### 🔨 My recent Pull Requests
 
+- [Fix zombie git processes that exhaust the container&#39;s PIDs](https://github.com/Frazzer951/docker-github-backup/pull/65) on [Frazzer951/docker-github-backup](https://github.com/Frazzer951/docker-github-backup)
 - [fix: make 2015 days 11, 19 and 20 handle the page examples](https://github.com/Frazzer951/Advent-Of-Code/pull/49) on [Frazzer951/Advent-Of-Code](https://github.com/Frazzer951/Advent-Of-Code)
 - [fix(app): update only ftm-bin through paru, and stop ftm-bin providing ftm](https://github.com/Frazzer951/ftm/pull/170) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [Source-built ftm Arch package, published to a paru PKGBUILD repository](https://github.com/Frazzer951/ftm/pull/169) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
 - [feat(app): dock the file viewer on the right side, in the left sidebar or as a tab](https://github.com/Frazzer951/ftm/pull/165) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
-- [feat(app): tasks, PRs and the file viewer as panels that stack, collapse or share tabs](https://github.com/Frazzer951/ftm/pull/164) on [Frazzer951/ftm](https://github.com/Frazzer951/ftm)
